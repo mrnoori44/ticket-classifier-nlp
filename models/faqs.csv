@@ -1,0 +1,11 @@
+intent,answer
+card_arrival,"Your card usually arrives within 5-7 business days after ordering. You can track your delivery status directly in the app under the Cards section. If it has been more than 10 days, please contact support."
+card_not_working,"First, make sure your card is activated in the app. Also check that it is not expired and is being inserted correctly into the reader. If the problem continues, try a different ATM or terminal and contact support if needed."
+lost_or_stolen_card,"If your card is lost or stolen, freeze it immediately from the app to prevent unauthorized use. Then contact our support team to permanently block the card and request a replacement."
+passcode_forgotten,You can reset your passcode by going to the security or login settings page in the app. You will need to verify your identity before setting a new passcode.
+cash_withdrawal_charge,"Some ATM operators charge an extra fee for withdrawals, which is separate from any fees we charge. This information is usually displayed on the ATM screen before you confirm the transaction."
+change_pin,You can change your PIN at any time from the card settings section in the app. Make sure you are in a secure location and choose a PIN that is easy for you to remember but hard for others to guess.
+request_refund,"Refunds typically take 3-5 business days to appear in your account, depending on the merchant and your bank processing times. If after 7 days you still have not received the refund, please contact support with your transaction details."
+transfer_fee_charged,"Transfer fees vary depending on the transfer type, amount, and destination country. You can always review the exact fee breakdown on the confirmation screen before completing a transfer."
+transfer_timing,Standard transfers usually take 1-3 business days. The exact timing depends on the destination bank and the transfer method selected. International transfers may take longer.
+top_up_failed,"A failed top-up can happen due to incorrect card details, insufficient balance, or your bank blocking the transaction. Please verify your details and try again. If the issue continues, contact your bank or our support team."
